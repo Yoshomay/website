@@ -26,17 +26,26 @@
 
 
         <div style="max-width: 375px;">Press the button below to reviel Aleph's name.<br>
-        <button>Aleph</button></div><br><br>
+            <input type="number" value="200"><br>
+            <button>Aleph</button>
+            <button>Stop</button>
+        </div><br><br>
 
         <div style="max-width: 375px;">Aleph's Name:<br><span id='aleph'></div>
 
 
         <script>
+
             document.getElementsByTagName('button')[0].addEventListener("click", () => {
-                setInterval(() => {
-                    document.getElementById('aleph').textContent += ' Aleph';
-                }, 200);
-            })
+                document.getElementById('aleph').textContent = '';
+                printName = setInterval(() => {document.getElementById('aleph').textContent += ' Aleph'}, document.getElementsByTagName('input')[0].value)
+
+
+            });
+            document.getElementsByTagName('button')[1].addEventListener("click", () => {
+                clearInterval(printName);
+                document.getElementById('aleph').textContent = '';
+            });
         </script>
         
 
