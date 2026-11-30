@@ -37,6 +37,7 @@
 
         <script>
             document.getElementsByTagName('button')[0].addEventListener("click", () => {
+                document.getElementById('aleph').textContent += ' Aleph'
                 printName = setInterval(() => {document.getElementById('aleph').textContent += ' Aleph'}, document.getElementsByTagName('input')[0].value)
 
             });
