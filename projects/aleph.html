@@ -28,6 +28,7 @@
         <div style="max-width: 375px;">Press the button below to reviel Aleph's name.<br><br>
             <input type="number" value="200"><br>
             <button>Aleph</button>
+            <button>Aleph 2</button>
             <button>Pause</button>
             <button>Stop</button>
         </div><br><br>
@@ -37,16 +38,20 @@
 
         <script>
             document.getElementsByTagName('button')[0].addEventListener("click", () => {
-                document.getElementById('aleph').textContent += ' Aleph'
-                printName = setInterval(() => {document.getElementById('aleph').textContent += ' Aleph'}, document.getElementsByTagName('input')[0].value)
-
+                document.getElementById('aleph').textContent += 'Aleph '
+                printName = setInterval(() => {document.getElementById('aleph').textContent += 'Aleph '}, document.getElementsByTagName('input')[0].value)
             });
 
             document.getElementsByTagName('button')[1].addEventListener("click", () => {
-                clearInterval(printName);
+                document.getElementById('aleph').textContent += 'Aleph '
+                printName = setInterval(() => {document.getElementById('aleph').textContent += document.getElementById('aleph').textContent}, document.getElementsByTagName('input')[0].value)
             });
 
             document.getElementsByTagName('button')[2].addEventListener("click", () => {
+                clearInterval(printName);
+            });
+
+            document.getElementsByTagName('button')[3].addEventListener("click", () => {
                 clearInterval(printName);
                 document.getElementById('aleph').textContent = '';
             });
