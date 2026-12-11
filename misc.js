@@ -89,9 +89,10 @@ if (!document.getElementById('isProjects')) {
 
 
 
-    for (let i = 0; i < 3; i++) {  //  unrelated but put br's at the bottom of the page
-        document.getElementsByTagName("html")[0].appendChild(document.createElement("br"));}
-
+    for (let i = 0; i < 2; i++) {  //  unrelated but put br's at the bottom of the page
+         document.getElementsByTagName("html")[0].appendChild(document.createElement("br"));}
+    //document.body.children[document.body.children.length - 4].style.marginBottom = '30px';
+    //console.log(document.body.children[document.body.children.length - 4])
 
 
 

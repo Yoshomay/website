@@ -182,4 +182,13 @@ pre {
   top: 0;
   left: 0;
   position: fixed;
+}
+
+#backgroundby {
+  bottom: 1%;
+}
+@media screen and (max-width: 1012px) {
+  #backgroundby {
+    margin-bottom: 40px;
+  }
 }/*# sourceMappingURL=divcss.css.map */

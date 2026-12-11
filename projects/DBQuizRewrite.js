@@ -93,7 +93,7 @@ const question9 = {
     correctAns: 1
 }
 const question10 = {
-    question: "'Dragon Ball Minus' is from what manga?",
+    question: "\"Dragon Ball Minus\" is from what manga?",
     ans1: "Dr. Slump",
     ans2: "Jaco the Galactic Patrolman",
     ans3: "Dragon Ball Super",
@@ -114,7 +114,7 @@ function applyQuestions(input) {
     scoreSpan.innerHTML = `Question #${currentQuestion}<br>Score: ${score}`;
 console.log(`input=${input}`);
 
-    if (currentQuestion == 1) {lastQuestionSpan.innerHTML = '';
+    if (currentQuestion == 1) {lastQuestionSpan.innerHTML = ''; return;
     } else if (wasLastQuestion === 'incorrect') {lastQuestionSpan.textContent = 'Incorrect,';
     } else if (wasLastQuestion === 'correct' && currentQuestion != 1) {lastQuestionSpan.textContent = `Correct,`;}
 

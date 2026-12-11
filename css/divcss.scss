@@ -136,3 +136,10 @@ pre {font-family: inherit;}
   position: fixed; 
   //backdrop-filter: blur(6px);
 }
+
+#backgroundby {
+  bottom: 1%;
+@media screen and (max-width: 1012px) {
+  margin-bottom: 40px;
+}
+}

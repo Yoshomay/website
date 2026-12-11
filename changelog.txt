@@ -1,1 +1,3 @@
-* added sin5 to /myfursona
+* Added the Winter theme (and made it default during christmas time :3, will probably do this for later decembers if i remember to)
+* Made the "Background by" section loaded in dynamically though js, so now it appears on every page and can easily be changed per theme
+* Added switch2 to /art

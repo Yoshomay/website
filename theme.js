@@ -49,6 +49,7 @@ const themeSettings = document.getElementById("themeSettings")
     createThemeButton('goldSRC', 'GoldSRC');
     createThemeButton('zorinLight', 'Zorin OS Light');
     createThemeButton('zorinDark', 'Zorin OS Dark');
+    createThemeButton('winter', 'Winter');
     createThemeButton('random', 'Random');
     createThemeButton('none', 'None');
     themeSettings.appendChild(document.createElement("br"));
@@ -66,17 +67,20 @@ const themeSettings = document.getElementById("themeSettings")
 //  set the theme if cookie has one
 theme = readCookie('theme');  //  set the theme
 
-if (theme == undefined || theme == null || theme == 'error') {  //  if there is no cookie set defaults
-    theme = '/css/theme.css'; setCookie('theme', '/css/theme.css')}  
+if ([undefined, null, 'error'].includes(theme)) {  //  if there is no cookie set defaults
+    theme = '/css/winter.css'; setCookie('theme', theme)}  
 
-else {  //  but if there is set it
-    themeLink.href = theme;}  
+themeLink.href = theme;
+
+//  restore this after december
+// else {  //  but if there is set it
+//     themeLink.href = theme;} 
 
 // code for the random theme option
 if (theme == '/css/random.css') {
     const themeList = ['theme', 'palmBeach', 'legacy', 'simpleLight', 'simpleDark', 
         'alpenglow', 'blender', 'oldReddit', 'twitter', 'youtube', 'source', 'goldSRC', 
-        'zorinLight', 'zorinDark']
+        'zorinLight', 'zorinDark', 'winter']
 
     let randomNumber = Math.floor(Math.random() * themeList.length);
 
@@ -104,6 +108,25 @@ function closeThemeSettings() {
 
 //  theme changing
 function themeChange(newTheme) {
-    themeLink.href = newTheme;
-    setCookie('theme', newTheme);
+    theme = newTheme
+    themeLink.href = theme;
+    setCookie('theme', theme);
+
+    if (document.getElementById('backgroundby')) {document.getElementById('backgroundby').remove();}
+    createBackgroundBy();
 }
+
+function createBackgroundBy() {
+    if (['/css/theme.css', '/css/winter.css'].includes(theme)) {
+        let backgroundby = document.createElement('div');
+        backgroundby.classList.add('version');
+        backgroundby.id = 'backgroundby';
+        backgroundby.style.bottom = '1%';
+
+        if (theme == '/css/theme.css')  backgroundby.innerHTML = `Background by <a href="https://pixabay.com/illustrations/mountains-landscape-night-6243826/" target="_blank">Mehdibahrami</a>`
+        if (theme == '/css/winter.css') backgroundby.innerHTML = `Background by <a href="https://unsplash.com/photos/a-snowy-landscape-with-trees-in-the-foreground-AKhkPXnobXw" target="_blank">Oleg Demakov</a>`
+
+        document.documentElement.appendChild(backgroundby);
+    }
+}
+createBackgroundBy()

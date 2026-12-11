@@ -1,3 +1,5 @@
+//  btw if u read this, i was very new to js when i made this, this code is garbage im aware i just cant be bothered to make it better
+
 const titleScreenDiv = document.getElementById('titleScreen');
 const questionsDiv = document.getElementById('questions');
 const preEndScreenDiv = document.getElementById('preEndScreen');
