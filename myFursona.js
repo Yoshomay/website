@@ -458,10 +458,6 @@ colCreator('unnamed',`
 
 if (document.getElementById('juevesDeRacismo')) {
 
-    
-colCreator('juevesDeRacismo.gif', `
-    Jueves De Racismo Zeraora. Zeraroa version <a href="https://tenor.com/view/racism-gif-25147153" target="_blank">this meme</a>
-    `, '8/11/24');
 
 colCreator('wendellCloseUp', `
     Close up render of <a href="https://fortnite.fandom.com/wiki/Wendell" target="_blank">Wendell</a>'s nose

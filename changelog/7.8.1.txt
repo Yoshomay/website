@@ -1,0 +1,2 @@
+* Added buttons to copy yosho's colors under his ref sheet on /myfursona
+* Added christmas animation to /myfursona and /art
