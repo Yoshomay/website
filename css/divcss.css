@@ -41,6 +41,7 @@
 .themeSettings {
   width: 200px;
   padding: 3px;
+  margin-bottom: 25px;
   display: flex;
   justify-content: center;
   z-index: 11;

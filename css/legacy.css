@@ -1,6 +1,7 @@
 body {
   background-image: url("../images/backgrounds/legacy.webp");
   background-repeat: repeat;
+  background-attachment: fixed;
   color: white;
 }
 
@@ -65,12 +66,12 @@ button {
   border-color: white;
 }
 @media screen and (min-width: 481px) {
-  .button0, #legacyButton {
-    text-shadow: 1px 1px 4px black;
-  }
   .button0:hover, #legacyButton:hover {
     box-shadow: 0 4px white;
     font-weight: bold;
+  }
+  .button0, #legacyButton {
+    text-shadow: 1px 1px 4px black;
   }
 }
 

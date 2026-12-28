@@ -1,2 +1,3 @@
-* Added buttons to copy yosho's colors under his ref sheet on /myfursona
-* Added christmas animation to /myfursona and /art
+* Fixed the art page not loading my art
+* Added the rest of the sticker pack credits on /myfursona
+* Added a bottom margin to the theme selection menu, so there's space between it and other stuff when on mobile

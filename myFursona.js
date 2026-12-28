@@ -44,9 +44,11 @@ colCreator('falke1',`
 
 colCreator('stickers', `
     <a href="https://t.me/addstickers/yoshomay" target="_blank">Telegram ych stickerpack</a> by PulexArt 
-    <a href="https://www.pulexart.com/store/p80/Pride_Stickers_2023.html" target="_blank">(1)</a> 
-    <a href="https://www.pulexart.com/store/p97/Pride_Stickers_2024.html" target="_blank">(2)</a>
-    <a href="https://www.pulexart.com/store/p26/australian-shepherd.html" target="_blank">(3)</a>
+    <a href="https://www.pulexart.com/shop/p/pride-sticker-bases-2023" target="_blank">(1)</a> 
+    <a href="https://www.pulexart.com/shop/p/pride-sticker-bases-2024" target="_blank">(2)</a>
+    <a href="https://www.pulexart.com/shop/p/australian-shepherd-sticker-bases" target="_blank">(3)</a>
+    <a href="https://www.pulexart.com/shop/p/valentines-sticker-bases" target="_blank">(4)</a>
+    <a href="https://www.pulexart.com/shop/p/pride-stickers-2026" target="_blank">(5)</a>
     `);
 
 
@@ -456,7 +458,7 @@ colCreator('unnamed',`
 /*     art page     */
 
 
-if (document.getElementById('juevesDeRacismo')) {
+if (document.getElementById('switch2')) {
 
 
 colCreator('wendellCloseUp', `
@@ -532,14 +534,6 @@ colCreator('earth', `
     Low poly Earth, following <a href="https://www.youtube.com/watch?v=8FXJJDFAL6o" target="_blank">Polygon<br>
     Runaway's tutorial.</a><br>
     `, '6/3/22');
-
-/*colCreator('discord', `
-    (new) Discord logo
-    `, '2/28/22');
-
-colCreator('anvil', `
-    Anvil following <a href="https://www.youtube.com/watch?v=yi87Dap_WOc&t" target="_blank">Blender Guru's</a> tutorial<br>
-    `, '3/29/22');*/
 
 colCreator('chess', `
     I modeled all the chess pieces and a
