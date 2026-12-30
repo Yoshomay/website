@@ -1,3 +1,11 @@
+@font-face {
+  font-family: Dejavu-Serif;
+  src: url(../DejaVuSerif.ttf);
+}
+body {
+  font-family: Dejavu-Serif;
+}
+
 @media screen and (min-width: 1013px) {
   .version {
     position: fixed;
@@ -58,19 +66,6 @@
   }
 }
 
-.myLinks {
-  line-height: 140%;
-}
-
-@supports not (-moz-animation: none) {
-  .myLinksContainer {
-    background: none;
-    backdrop-filter: blur(0px);
-  }
-  .myLinksContainer .myLinks {
-    background-color: rgba(0, 0, 0, 0.1);
-  }
-}
 .links {
   margin: 0 auto 20px;
 }
@@ -116,11 +111,6 @@ pre {
   .artGridContainer .youtubeiframe {
     width: 90%;
   }
-  @supports not (-moz-animation: none) {
-    .artGridContainer .col {
-      background-color: rgba(0, 0, 0, 0);
-    }
-  }
 }
 @media screen and (min-width: 481px) {
   .artGridContainer {
@@ -143,6 +133,7 @@ pre {
 }
 
 .col {
+  background-color: none;
   align-self: center;
   max-width: 250px;
 }

@@ -1,3 +1,12 @@
+@font-face {
+  font-family: Dejavu-Serif;
+  src: url(../DejaVuSerif.ttf);
+}
+
+body {
+  font-family: Dejavu-Serif;
+}
+
 .version {
   //pc
 @media screen and (min-width: 1013px) {
@@ -50,11 +59,8 @@
 
 }
 
-.myLinks {line-height: 140%;}
-@supports not (-moz-animation: none) {
-  .myLinksContainer {background: none; backdrop-filter: blur(0px);
-  .myLinks {background-color: rgba(0, 0, 0, 0.1);}
-}}
+
+
 .links {margin: 0 auto 20px;}
 #linksText {display: block;}
 
@@ -82,9 +88,7 @@ pre {font-family: inherit;}
     justify-content: center;
     padding: 1em;
     img {width: 90%;}
-    .youtubeiframe {width: 90%; }
-    @supports not (-moz-animation: none) {  //  chromium
-      .col {background-color: rgba(0,0,0,0);}}
+    .youtubeiframe {width: 90%; }     
 }
 
   @media screen and (min-width: 481px) {  //  pc
@@ -101,6 +105,7 @@ pre {font-family: inherit;}
 }
 
 .col {
+      background-color: none;
       align-self: center;
       max-width: 250px;
       @media screen and (max-width: 480px) {
