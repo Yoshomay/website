@@ -1,3 +1,3 @@
-* Set the default font to DeJavu Serif (the default on the flatpak verison of firefox)
+* Set the default font to DejaVu Serif (the default on the flatpak verison of firefox)
 * Fixed /mylinks not looking correct (and just fixed a lot of issues in the html)
 * Fixed the winter theme not having the winter button selected in the theme settings
